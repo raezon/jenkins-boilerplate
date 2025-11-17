@@ -1,0 +1,9 @@
+workflow-aggregator
+blueocean
+git
+github
+github-branch-source
+slack
+cloudbees-folder
+job-dsl
+configuration-as-code
